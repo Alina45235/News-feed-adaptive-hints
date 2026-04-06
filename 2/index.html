@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости с автоподгрузкой</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="../index.html" class="back-btn">← Назад к заданиям</a>
+    <header>
+        <h1>Бесконечные новости</h1>
+        <p class="subtitle">Новости автоматически загружаются при прокрутке вниз</p>
+    </header>
+    
+    <main id="newsContainer">
+        <!-- Новости будут добавляться здесь через JavaScript -->
+    </main>
+    
+    <div id="loadingIndicator" class="loading-indicator">
+        <div class="spinner"></div>
+        <p>Загрузка новостей...</p>
+    </div>
+    
+    <div id="endMessage" class="end-message">
+        <p>Все новости загружены!</p>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
